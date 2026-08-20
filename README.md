@@ -17,7 +17,7 @@ I build **full-stack applications, distributed systems, and AI-powered softwares
 ▸ Built **BlueTransfer** · Offline digital payment system using Bluetooth Mesh Networking</br>
 ▸ Developing an **AI-Driven Conversational Intelligence Platform** · Multi-module NLP system for real-time conversational analysis</br>
 
-Currently building **BlueTransfer**, **AI-Driven Conversational Intelligence Platform**, and **Campus Connect v2**.
+Currently building **NetGuardian**, **AI-Driven Conversational Intelligence Platform**, and **Campus Connect v2**.
 <br/>
 <p>
   <strong>Tech Stack : </strong>
